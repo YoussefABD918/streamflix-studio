@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" 
+      xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="streamflix.javaFX.controller.SettingsController"
+      spacing="20" styleClass="page-container">
+    
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+    
+    <Label text="Settings" styleClass="page-title"/>
+    
+    <VBox spacing="15" styleClass="settings-section">
+        <Label text="Appearance" styleClass="section-title"/>
+        
+        <HBox alignment="CENTER_LEFT" spacing="20">
+            <Label text="Dark Mode" HBox.hgrow="ALWAYS"/>
+            <CheckBox fx:id="darkModeCheckbox" selected="true"/>
+        </HBox>
+        
+        <HBox alignment="CENTER_LEFT" spacing="20">
+            <Label text="Notifications" HBox.hgrow="ALWAYS"/>
+            <CheckBox fx:id="notificationsCheckbox" selected="true"/>
+        </HBox>
+        
+        <HBox alignment="CENTER_LEFT" spacing="20">
+            <Label text="Auto-save" HBox.hgrow="ALWAYS"/>
+            <CheckBox fx:id="autoSaveCheckbox" selected="false"/>
+        </HBox>
+        
+        <HBox alignment="CENTER_LEFT" spacing="20">
+            <Label text="Default Video Quality" HBox.hgrow="ALWAYS"/>
+            <ComboBox fx:id="qualityComboBox" prefWidth="150"/>
+        </HBox>
+    </VBox>
+    
+    <HBox spacing="10">
+        <Button text="Save Changes" styleClass="primary-button" onAction="#saveChanges"/>
+        <Button text="Reset to Defaults" onAction="#resetToDefaults"/>
+    </HBox>
+    
+</VBox>

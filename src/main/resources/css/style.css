@@ -1,0 +1,230 @@
+/* Root - Netflix Black */
+.root {
+    -fx-background-color: #141414;
+    -fx-font-family: 'Segoe UI', 'Netflix Sans', Arial, sans-serif;
+}
+
+/* Top Navigation Bar */
+.top-navbar {
+    -fx-background-color: rgba(0, 0, 0, 0.95);
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0, 0, 2);
+}
+
+.logo-text {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E50914;
+    -fx-font-family: 'Arial Black', sans-serif;
+}
+
+/* Navigation Links (Netflix style) */
+.nav-link {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e5e5e5;
+    -fx-font-size: 14px;
+    -fx-padding: 8 12;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.nav-link:hover {
+    -fx-text-fill: #b3b3b3;
+}
+
+.nav-link.active {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Search Box */
+.search-box {
+    -fx-background-color: rgba(0, 0, 0, 0.7);
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #808080;
+    -fx-border-color: #333;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 8 15;
+}
+
+/* Content Area */
+.content-area {
+    -fx-background-color: #141414;
+}
+
+/* Home Page */
+.home-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.home-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.home-container {
+    -fx-background-color: #141414;
+}
+
+/* Hero Section */
+.hero-section {
+    -fx-background-color: linear-gradient(to bottom, transparent, #141414);
+    -fx-background-radius: 0;
+}
+
+.hero-title {
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.hero-description {
+    -fx-font-size: 18px;
+    -fx-text-fill: white;
+    -fx-line-spacing: 2;
+}
+
+.hero-play-button {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 30;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.hero-play-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.75);
+}
+
+.hero-info-button {
+    -fx-background-color: rgba(109, 109, 110, 0.7);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 30;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.hero-info-button:hover {
+    -fx-background-color: rgba(109, 109, 110, 0.4);
+}
+
+/* Category Titles */
+.category-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e5e5e5;
+}
+
+/* Movie Row Scrolling */
+.movie-row-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.movie-row-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.movie-row-scroll .scroll-bar:horizontal {
+    -fx-pref-height: 8;
+}
+
+.movie-row-scroll .scroll-bar:horizontal .track {
+    -fx-background-color: #2a2a2a;
+}
+
+.movie-row-scroll .scroll-bar:horizontal .thumb {
+    -fx-background-color: #4a4a4a;
+}
+
+.movie-row {
+    -fx-background-color: transparent;
+    -fx-padding: 10 0;
+}
+
+/* Movie Cards */
+.movie-card {
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.movie-title {
+    -fx-text-fill: #e5e5e5;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* Scrollbar styling */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #4a4a4a;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #1a1a1a;
+	/* Projects Page */
+	.page-container {
+	    -fx-background-color: #141414;
+	}
+
+	.page-title {
+	    -fx-font-size: 32px;
+	    -fx-font-weight: bold;
+	    -fx-text-fill: white;
+	}
+
+	.primary-button {
+	    -fx-background-color: #E50914;
+	    -fx-text-fill: white;
+	    -fx-font-weight: bold;
+	    -fx-font-size: 14px;
+	    -fx-padding: 12 24;
+	    -fx-background-radius: 8;
+	    -fx-cursor: hand;
+	}
+
+	.primary-button:hover {
+	    -fx-background-color: #f40612;
+	}
+
+	.projects-scroll {
+	    -fx-background-color: transparent;
+	    -fx-background: transparent;
+	}
+
+	.projects-scroll > .viewport {
+	    -fx-background-color: transparent;
+	}
+
+	.projects-grid {
+	    -fx-background-color: transparent;
+	}
+
+	/* Dialog styling */
+	.dialog-pane {
+	    -fx-background-color: #1a1a1a;
+	}
+
+	.dialog-pane .label {
+	    -fx-text-fill: white;
+	}
+
+	.dialog-pane .button {
+	    -fx-background-color: #E50914;
+	    -fx-text-fill: white;
+	    -fx-cursor: hand;
+	}
+
+	.dialog-pane .button:hover {
+	    -fx-background-color: #f40612;
+	}
+}

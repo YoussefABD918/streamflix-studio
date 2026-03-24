@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/21" 
+            xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="streamflix.javaFX.controller.HomeController"
+            fitToWidth="true" styleClass="home-scroll">
+    
+    <VBox spacing="30" styleClass="home-container">
+        <padding>
+            <Insets top="20" right="30" bottom="30" left="30"/>
+        </padding>
+        
+        <!-- Featured/Hero Section -->
+        <VBox fx:id="heroSection" styleClass="hero-section" spacing="20">
+            <padding>
+                <Insets top="100" right="50" bottom="100" left="50"/>
+            </padding>
+            
+            <Label fx:id="heroTitle" text="Stranger Things" styleClass="hero-title"/>
+            <Label fx:id="heroDescription" text="When a young boy vanishes, a small town uncovers a mystery involving secret experiments." 
+                   styleClass="hero-description" wrapText="true" maxWidth="600"/>
+            
+            <HBox spacing="15">
+                <Button text="▶ Play" styleClass="hero-play-button" onAction="#playFeatured"/>
+                <Button text="ℹ More Info" styleClass="hero-info-button" onAction="#showFeaturedInfo"/>
+            </HBox>
+        </VBox>
+        
+        <!-- Movie Categories -->
+        <VBox spacing="20">
+            <!-- Trending Now -->
+            <VBox spacing="10">
+                <Label text="Trending Now" styleClass="category-title"/>
+                <ScrollPane fitToHeight="true" styleClass="movie-row-scroll">
+                    <HBox fx:id="trendingRow" spacing="15" styleClass="movie-row"/>
+                </ScrollPane>
+            </VBox>
+            
+            <!-- New Releases -->
+            <VBox spacing="10">
+                <Label text="New Releases" styleClass="category-title"/>
+                <ScrollPane fitToHeight="true" styleClass="movie-row-scroll">
+                    <HBox fx:id="newReleasesRow" spacing="15" styleClass="movie-row"/>
+                </ScrollPane>
+            </VBox>
+            
+            <!-- Action Movies -->
+            <VBox spacing="10">
+                <Label text="Action and Adventure" styleClass="category-title"/>
+                <ScrollPane fitToHeight="true" styleClass="movie-row-scroll">
+                    <HBox fx:id="actionRow" spacing="15" styleClass="movie-row"/>
+                </ScrollPane>
+            </VBox>
+            
+            <!-- Drama -->
+            <VBox spacing="10">
+                <Label text="Drama" styleClass="category-title"/>
+                <ScrollPane fitToHeight="true" styleClass="movie-row-scroll">
+                    <HBox fx:id="dramaRow" spacing="15" styleClass="movie-row"/>
+                </ScrollPane>
+            </VBox>
+            
+            <!-- Comedy -->
+            <VBox spacing="10">
+                <Label text="Comedy" styleClass="category-title"/>
+                <ScrollPane fitToHeight="true" styleClass="movie-row-scroll">
+                    <HBox fx:id="comedyRow" spacing="15" styleClass="movie-row"/>
+                </ScrollPane>
+            </VBox>
+        </VBox>
+        
+    </VBox>
+</ScrollPane>

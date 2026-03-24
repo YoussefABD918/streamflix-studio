@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" 
+      xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="streamflix.javaFX.controller.UploadController"
+      spacing="20" styleClass="page-container" alignment="CENTER">
+    
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+    
+    <Label text="Upload Video" styleClass="page-title"/>
+    
+    <VBox fx:id="uploadDropzone" styleClass="upload-dropzone" alignment="CENTER" spacing="20" 
+          VBox.vgrow="ALWAYS" maxWidth="600">
+        <Label text="📁" style="-fx-font-size: 64px;"/>
+        <Label text="Drag and drop your video here" styleClass="upload-text"/>
+        <Label text="or" styleClass="upload-subtitle"/>
+        <Button text="Browse Files" styleClass="primary-button" onAction="#browseFiles"/>
+        <Label fx:id="uploadStatusLabel" styleClass="upload-subtitle"/>
+    </VBox>
+    
+</VBox>

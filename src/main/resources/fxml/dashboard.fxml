@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" 
+      xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="streamflix.javaFX.controller.DashboardController"
+      spacing="20" styleClass="page-container">
+    
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+    
+    <!-- Page Title -->
+    <Label text="Dashboard" styleClass="page-title"/>
+    
+    <!-- Stats Grid -->
+    <GridPane hgap="20" vgap="20">
+        <columnConstraints>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+        </columnConstraints>
+        
+        <!-- Total Videos Card -->
+        <VBox styleClass="stat-card" GridPane.columnIndex="0">
+            <Label text="Total Videos" styleClass="stat-label"/>
+            <Label text="124" styleClass="stat-value"/>
+            <Label text="+12% from last month" styleClass="stat-change"/>
+        </VBox>
+        
+        <!-- Total Views Card -->
+        <VBox styleClass="stat-card" GridPane.columnIndex="1">
+            <Label text="Total Views" styleClass="stat-label"/>
+            <Label text="1.2M" styleClass="stat-value"/>
+            <Label text="+23% from last month" styleClass="stat-change"/>
+        </VBox>
+        
+        <!-- Watch Time Card -->
+        <VBox styleClass="stat-card" GridPane.columnIndex="2">
+            <Label text="Watch Time" styleClass="stat-label"/>
+            <Label text="45.3K hrs" styleClass="stat-value"/>
+            <Label text="+8% from last month" styleClass="stat-change"/>
+        </VBox>
+        
+        <!-- Subscribers Card -->
+        <VBox styleClass="stat-card" GridPane.columnIndex="3">
+            <Label text="Subscribers" styleClass="stat-label"/>
+            <Label text="89.5K" styleClass="stat-value"/>
+            <Label text="+156 this week" styleClass="stat-change"/>
+        </VBox>
+    </GridPane>
+    
+    <!-- Recent Activity -->
+    <VBox spacing="15" VBox.vgrow="ALWAYS">
+        <Label text="Recent Activity" styleClass="section-title"/>
+        
+        <TableView fx:id="activityTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn text="Video Title" prefWidth="300"/>
+                <TableColumn text="Status" prefWidth="120"/>
+                <TableColumn text="Views" prefWidth="100"/>
+                <TableColumn text="Date" prefWidth="150"/>
+            </columns>
+        </TableView>
+    </VBox>
+    
+</VBox>
